@@ -8,7 +8,7 @@ own character on the screen.
 
 ## Install
 
-1. Download `Glimo-Setup-0.1.0-beta.10.exe` from the [latest release](../../releases/latest).
+1. Download `Glimo-Setup-0.1.0-beta.11.exe` from the [latest release](../../releases/latest).
 2. Open it. Windows may say "Windows protected your PC" because the installer is not signed yet:
    choose "More info", then "Run anyway".
 3. Glimo opens and asks one thing: click **Connect with Claude Code**.
@@ -40,7 +40,7 @@ propio personaje en pantalla.
 
 ## Instalar
 
-1. Descarga `Glimo-Setup-0.1.0-beta.10.exe` de la [última versión](../../releases/latest).
+1. Descarga `Glimo-Setup-0.1.0-beta.11.exe` de la [última versión](../../releases/latest).
 2. Ábrelo. Windows puede decir "Windows protegió su PC" porque el instalador aún no está firmado:
    elige "Más información" y luego "Ejecutar de todas formas".
 3. Glimo se abre y te pide una sola cosa: haz clic en **Conectar con Claude Code**.
