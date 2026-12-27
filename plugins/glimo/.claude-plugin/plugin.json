@@ -1,0 +1,14 @@
+{
+  "name": "glimo",
+  "version": "0.1.0",
+  "description": "Your Glimo characters show when Claude is working, needs you or has finished, also in the cloud. Its hooks send only the state, never what you write.",
+  "author": {
+    "name": "Glimo contributors",
+    "url": "https://glimo.glimo-edge.workers.dev"
+  },
+  "homepage": "https://glimo.glimo-edge.workers.dev",
+  "repository": "https://github.com/pundum/glimo-app",
+  "privacyPolicyUrl": "https://glimo.glimo-edge.workers.dev/privacy",
+  "license": "Apache-2.0",
+  "keywords": ["status", "notifications", "avatar"]
+}

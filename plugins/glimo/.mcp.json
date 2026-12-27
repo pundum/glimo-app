@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "glimo": {
+      "type": "http",
+      "url": "https://glimo.glimo-edge.workers.dev/mcp"
+    }
+  }
+}

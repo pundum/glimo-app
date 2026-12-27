@@ -24,6 +24,12 @@ own character on the screen.
 In the Glimo window, **On the screen** only hides a character: its AI stays connected. The
 switch next to each AI's name connects or disconnects it.
 
+## Claude in the cloud (optional)
+
+From beta 15 on. The app sees what happens on your computer. For Claude's tasks in the cloud there is a plugin:
+in Claude Code, `/plugin install glimo --marketplace pundum/glimo-app`, and then connect Glimo
+with your Google account. What it sends is in [its page](plugins/glimo/README.md).
+
 ## Updates
 
 From beta 12 on, Glimo updates itself: when there is a new version your character asks you, and
@@ -32,7 +38,7 @@ latest; you can turn that off in Settings.
 
 ## Your privacy
 
-What you do with your AI never leaves your computer. To connect an AI, Glimo adds a few hooks to its personal
+Without the plugin above, what you do with your AI never leaves your computer. To connect an AI, Glimo adds a few hooks to its personal
 settings; only the moment and the kind of tool travel, never your prompts, files or answers.
 Disconnect any time from the Glimo window or from Glimo's icon, next to the clock.
 
@@ -64,6 +70,12 @@ propio personaje en pantalla.
 En la ventana de Glimo, **En pantalla** solo esconde un personaje: su IA sigue conectada. El
 interruptor junto al nombre de cada IA la conecta o la desconecta.
 
+## Claude en la nube (opcional)
+
+Desde la beta 15. La app ve lo que pasa en tu computador. Para las tareas de Claude en la nube hay un plugin:
+en Claude Code, `/plugin install glimo --marketplace pundum/glimo-app`, y luego conecta Glimo
+con tu cuenta de Google. Lo que envía está en [su página](plugins/glimo/README.md).
+
 ## Actualizaciones
 
 Desde la beta 12, Glimo se actualiza solo: cuando hay una versión nueva tu personaje te pregunta, y
@@ -72,7 +84,7 @@ versión; puedes apagarlo en Ajustes.
 
 ## Tu privacidad
 
-Lo que haces con tu IA nunca sale de tu computador. Para conectar una IA, Glimo agrega unos avisos a su configuración
+Sin el plugin de arriba, lo que haces con tu IA nunca sale de tu computador. Para conectar una IA, Glimo agrega unos avisos a su configuración
 personal; solo viaja el momento y el tipo de herramienta, nunca tus mensajes, archivos ni
 respuestas. Puedes desconectarla cuando quieras desde la ventana de Glimo o desde el ícono de
 Glimo, junto al reloj.

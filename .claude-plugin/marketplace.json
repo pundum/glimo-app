@@ -1,0 +1,14 @@
+{
+  "name": "glimo",
+  "description": "Glimo: your AI as a living character that shows its real status.",
+  "owner": {
+    "name": "Glimo contributors"
+  },
+  "plugins": [
+    {
+      "name": "glimo",
+      "source": "./plugins/glimo",
+      "description": "Your Glimo characters show when Claude is working, needs you or has finished, also in the cloud."
+    }
+  ]
+}

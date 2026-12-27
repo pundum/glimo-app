@@ -1,0 +1,122 @@
+{
+  "description": "Tells Glimo whether Claude is working, needs you or has finished. Only the state and the session id, never what you or Claude write.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "plugin:glimo:glimo",
+            "tool": "glimo_status",
+            "timeout": 10,
+            "input": {
+              "agent": "cc-${session_id}",
+              "name": "Claude",
+              "state": "working",
+              "reason": "working",
+              "quiet": true
+            }
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "AskUserQuestion|ExitPlanMode",
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "plugin:glimo:glimo",
+            "tool": "glimo_status",
+            "timeout": 10,
+            "input": {
+              "agent": "cc-${session_id}",
+              "name": "Claude",
+              "state": "waiting",
+              "reason": "input-required",
+              "quiet": true
+            }
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "AskUserQuestion|ExitPlanMode|mcp__(?!.*glimo).*",
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "plugin:glimo:glimo",
+            "tool": "glimo_status",
+            "timeout": 10,
+            "input": {
+              "agent": "cc-${session_id}",
+              "name": "Claude",
+              "state": "working",
+              "reason": "working",
+              "quiet": true
+            }
+          }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "matcher": "permission_prompt|elicitation_dialog|elicitation_url_dialog",
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "plugin:glimo:glimo",
+            "tool": "glimo_status",
+            "timeout": 10,
+            "input": {
+              "agent": "cc-${session_id}",
+              "name": "Claude",
+              "state": "waiting",
+              "reason": "awaiting-approval",
+              "quiet": true
+            }
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "plugin:glimo:glimo",
+            "tool": "glimo_status",
+            "timeout": 10,
+            "input": {
+              "agent": "cc-${session_id}",
+              "name": "Claude",
+              "state": "done",
+              "reason": "completed",
+              "quiet": true
+            }
+          }
+        ]
+      }
+    ],
+    "StopFailure": [
+      {
+        "hooks": [
+          {
+            "type": "mcp_tool",
+            "server": "plugin:glimo:glimo",
+            "tool": "glimo_status",
+            "timeout": 10,
+            "input": {
+              "agent": "cc-${session_id}",
+              "name": "Claude",
+              "state": "blocked",
+              "reason": "failed",
+              "quiet": true
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
