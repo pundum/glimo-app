@@ -8,7 +8,7 @@ own character on the screen.
 
 ## Install
 
-1. Download `Glimo-Setup-0.1.0-beta.12.exe` from the [latest release](../../releases/latest).
+1. Download `Glimo-Setup-0.1.0-beta.17.exe` from the [latest release](../../releases/latest).
 2. Open it. Windows may say "Windows protected your PC" because the installer is not signed yet:
    choose "More info", then "Run anyway".
 3. Glimo opens and asks one thing: click **Connect with Claude Code**.
@@ -24,12 +24,6 @@ own character on the screen.
 In the Glimo window, **On the screen** only hides a character: its AI stays connected. The
 switch next to each AI's name connects or disconnects it.
 
-## Claude in the cloud (optional)
-
-From beta 15 on. The app sees what happens on your computer. For Claude's tasks in the cloud there is a plugin:
-in Claude Code, `/plugin install glimo --marketplace pundum/glimo-app`, and then connect Glimo
-with your Google account. What it sends is in [its page](plugins/glimo/README.md).
-
 ## Updates
 
 From beta 12 on, Glimo updates itself: when there is a new version your character asks you, and
@@ -38,9 +32,12 @@ latest; you can turn that off in Settings.
 
 ## Your privacy
 
-Without the plugin above, what you do with your AI never leaves your computer. To connect an AI, Glimo adds a few hooks to its personal
+What you do with your AI never leaves your computer. To connect an AI, Glimo adds a few hooks to its personal
 settings; only the moment and the kind of tool travel, never your prompts, files or answers.
 Disconnect any time from the Glimo window or from Glimo's icon, next to the clock.
+
+An account is optional. If you sign in, we keep a number that identifies you and your prizes, so
+they follow you to another computer: never your email or your name.
 
 ---
 
@@ -54,7 +51,7 @@ propio personaje en pantalla.
 
 ## Instalar
 
-1. Descarga `Glimo-Setup-0.1.0-beta.12.exe` de la [última versión](../../releases/latest).
+1. Descarga `Glimo-Setup-0.1.0-beta.17.exe` de la [última versión](../../releases/latest).
 2. Ábrelo. Windows puede decir "Windows protegió su PC" porque el instalador aún no está firmado:
    elige "Más información" y luego "Ejecutar de todas formas".
 3. Glimo se abre y te pide una sola cosa: haz clic en **Conectar con Claude Code**.
@@ -70,12 +67,6 @@ propio personaje en pantalla.
 En la ventana de Glimo, **En pantalla** solo esconde un personaje: su IA sigue conectada. El
 interruptor junto al nombre de cada IA la conecta o la desconecta.
 
-## Claude en la nube (opcional)
-
-Desde la beta 15. La app ve lo que pasa en tu computador. Para las tareas de Claude en la nube hay un plugin:
-en Claude Code, `/plugin install glimo --marketplace pundum/glimo-app`, y luego conecta Glimo
-con tu cuenta de Google. Lo que envía está en [su página](plugins/glimo/README.md).
-
 ## Actualizaciones
 
 Desde la beta 12, Glimo se actualiza solo: cuando hay una versión nueva tu personaje te pregunta, y
@@ -84,7 +75,10 @@ versión; puedes apagarlo en Ajustes.
 
 ## Tu privacidad
 
-Sin el plugin de arriba, lo que haces con tu IA nunca sale de tu computador. Para conectar una IA, Glimo agrega unos avisos a su configuración
+Lo que haces con tu IA nunca sale de tu computador. Para conectar una IA, Glimo agrega unos avisos a su configuración
 personal; solo viaja el momento y el tipo de herramienta, nunca tus mensajes, archivos ni
 respuestas. Puedes desconectarla cuando quieras desde la ventana de Glimo o desde el ícono de
 Glimo, junto al reloj.
+
+La cuenta es opcional. Si entras, guardamos un número que te identifica y tus premios, para que te
+sigan a otro computador: nunca tu correo ni tu nombre.
